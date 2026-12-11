@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BBSTG</string>
+    <string name="splash_credit_prefix">Standard Treatment Guideline app created by </string>
+    <string name="splash_credit_author">Dr. Bijoy Biswas</string>
+</resources>
