@@ -1,0 +1,11 @@
+<resources>
+    <color name="saffron">#FF9933</color>
+    <color name="saffron_dark">#E67E00</color>
+    <color name="india_green">#138808</color>
+    <color name="india_green_dark">#0D6305</color>
+    <color name="pure_white">#FFFFFF</color>
+    <color name="light_surface">#F8FAF8</color>
+    <color name="text_dark">#1A1C1E</color>
+    <color name="text_muted">#5C646B</color>
+    <color name="highlight_yellow">#FFF176</color>
+</resources>
