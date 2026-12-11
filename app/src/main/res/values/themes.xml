@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.BBSTG" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/saffron</item>
+        <item name="colorOnPrimary">@color/pure_white</item>
+        <item name="colorSecondary">@color/india_green</item>
+        <item name="colorOnSecondary">@color/pure_white</item>
+        <item name="android:windowBackground">@color/pure_white</item>
+        <item name="android:statusBarColor">@color/saffron</item>
+    </style>
+
+    <style name="Theme.BBSTG.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/pure_white</item>
+        <item name="android:statusBarColor">@color/pure_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
